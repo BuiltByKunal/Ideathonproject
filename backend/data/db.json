@@ -1,0 +1,1295 @@
+{
+  "users": [
+    {
+      "id": "u-admin-1",
+      "name": "Aarav Sharma",
+      "email": "admin@jansetu.demo",
+      "phone": "9000000001",
+      "role": "admin",
+      "state": "Delhi",
+      "district": "New Delhi",
+      "language": "en",
+      "passwordHash": "$2a$10$meipeYhxlrYmj0Yg7zhibe.fCwOoFNHUrfMwP8vsoTuE7WQvBm5Qa",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-auth-1",
+      "name": "Municipal Officer",
+      "email": "municipal@jansetu.demo",
+      "phone": "9000000002",
+      "role": "authority",
+      "state": "Delhi",
+      "district": "New Delhi",
+      "language": "en",
+      "department": "Municipal/Public Works Authority",
+      "passwordHash": "$2a$10$jn4Z7DmEY/ZXyEEy05owA.KXe0nnCVcnzUfheVXf1Hyc6DzAOZN4e",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-auth-2",
+      "name": "Electricity Officer",
+      "email": "electricity@jansetu.demo",
+      "phone": "9000000003",
+      "role": "authority",
+      "state": "Delhi",
+      "district": "New Delhi",
+      "language": "en",
+      "department": "Electricity Board",
+      "passwordHash": "$2a$10$k09lKW3Ae6zYLFqD.nSWZO4H0JjGVwVNKrP2aazZQM.z45TnAYLta",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-auth-3",
+      "name": "Health Officer",
+      "email": "health@jansetu.demo",
+      "phone": "9000000004",
+      "role": "authority",
+      "state": "Delhi",
+      "district": "New Delhi",
+      "language": "en",
+      "department": "Public Health Department",
+      "passwordHash": "$2a$10$6FYAeu2yje6ksAH2iXjaZuHZQcDEtIiG79zW8/cBpbmE.JPTZOXn6",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-cit-1",
+      "name": "Priya Verma",
+      "email": "priya@demo.in",
+      "phone": "9000000011",
+      "role": "citizen",
+      "state": "Delhi",
+      "district": "South Delhi",
+      "language": "en",
+      "passwordHash": "$2a$10$tiSidB/OUucdAXKDCMeAvuKg4e.u5/fIkTFCbLwu92WG2383bg79e",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-cit-2",
+      "name": "Rohan Gupta",
+      "email": "rohan@demo.in",
+      "phone": "9000000012",
+      "role": "citizen",
+      "state": "Delhi",
+      "district": "East Delhi",
+      "language": "hi",
+      "passwordHash": "$2a$10$O9TIO3aw3cZNv6eotmFD9utAqkCbY2hZqWW4X1CozP9qlMHeIK.0C",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-cit-3",
+      "name": "Neha Singh",
+      "email": "neha@demo.in",
+      "phone": "9000000013",
+      "role": "citizen",
+      "state": "UP",
+      "district": "Noida",
+      "language": "en",
+      "passwordHash": "$2a$10$r/xHCV2GgnIal7ad5TMHZeSB9jgmzQMqb593s27DtLaVjA8XlQS5i",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-cit-4",
+      "name": "Imran Khan",
+      "email": "imran@demo.in",
+      "phone": "9000000014",
+      "role": "citizen",
+      "state": "Maharashtra",
+      "district": "Pune",
+      "language": "hi",
+      "passwordHash": "$2a$10$I8wFuFG4SDNllhmhO/Nbk.YC4fq3S5vCUWrXRq/YeHSYZs0mrIHBC",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    },
+    {
+      "id": "u-cit-5",
+      "name": "Sana Ali",
+      "email": "sana@demo.in",
+      "phone": "9000000015",
+      "role": "citizen",
+      "state": "Karnataka",
+      "district": "Bengaluru",
+      "language": "en",
+      "passwordHash": "$2a$10$.4OQBq8qzOs75siF6QBmNeBLRj0ofR8LEZn.HbcDbE6j/oUC0ZL06",
+      "createdAt": "2026-08-19T15:18:28.731Z"
+    }
+  ],
+  "complaints": [
+    {
+      "id": "c-1",
+      "complaintId": "JS-2026-CQAKBCW",
+      "citizenId": "u-cit-1",
+      "title": "Roads & Infrastructure issue reported",
+      "description": "Demo complaint 1 about roads & infrastructure issue in locality.",
+      "category": "Roads & Infrastructure",
+      "department": "Municipal/Public Works Authority",
+      "location": {
+        "state": "Delhi",
+        "district": "South Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6139,
+        "longitude": 77.209
+      },
+      "priority": "High",
+      "status": "submitted",
+      "evidence": [],
+      "assignedAuthority": "u-auth-1",
+      "createdAt": "2026-08-19T15:18:28.732Z",
+      "updatedAt": "2026-08-19T15:18:28.732Z",
+      "slaDeadline": "2026-08-21T15:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-19T15:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-19T15:18:28.732Z",
+          "note": "Detected keywords aligned to roads & infrastructure concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-19T15:19:28.732Z",
+          "note": "Assigned to Municipal/Public Works Authority."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-2",
+      "complaintId": "JS-2026-RBHPAVZ",
+      "citizenId": "u-cit-2",
+      "title": "Water Supply issue reported",
+      "description": "Demo complaint 2 about water supply issue in locality.",
+      "category": "Water Supply",
+      "department": "Water Board",
+      "location": {
+        "state": "Delhi",
+        "district": "East Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.614900000000002,
+        "longitude": 77.21000000000001
+      },
+      "priority": "Medium",
+      "status": "assigned",
+      "evidence": [],
+      "assignedAuthority": "u-auth-2",
+      "createdAt": "2026-08-19T07:18:28.732Z",
+      "updatedAt": "2026-08-19T07:18:28.732Z",
+      "slaDeadline": "2026-08-21T07:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-19T07:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-19T07:18:28.732Z",
+          "note": "Detected keywords aligned to water supply concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-19T07:19:28.732Z",
+          "note": "Assigned to Water Board."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-3",
+      "complaintId": "JS-2026-AHD4BSB",
+      "citizenId": "u-cit-3",
+      "title": "Electricity issue reported",
+      "description": "Demo complaint 3 about electricity issue in locality.",
+      "category": "Electricity",
+      "department": "Electricity Board",
+      "location": {
+        "state": "UP",
+        "district": "Noida",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6159,
+        "longitude": 77.211
+      },
+      "priority": "High",
+      "status": "in_review",
+      "evidence": [],
+      "assignedAuthority": "u-auth-3",
+      "createdAt": "2026-08-18T23:18:28.732Z",
+      "updatedAt": "2026-08-18T23:18:28.732Z",
+      "slaDeadline": "2026-08-20T23:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-18T23:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-18T23:18:28.732Z",
+          "note": "Detected keywords aligned to electricity concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-18T23:19:28.732Z",
+          "note": "Assigned to Electricity Board."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-19T02:18:28.732Z",
+          "note": "Authority has started review."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-4",
+      "complaintId": "JS-2026-LTSLXV9",
+      "citizenId": "u-cit-4",
+      "title": "Sanitation issue reported",
+      "description": "Demo complaint 4 about sanitation issue in locality.",
+      "category": "Sanitation",
+      "department": "Municipal Sanitation",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6169,
+        "longitude": 77.212
+      },
+      "priority": "Medium",
+      "status": "action_taken",
+      "evidence": [],
+      "assignedAuthority": "u-auth-1",
+      "createdAt": "2026-08-18T15:18:28.732Z",
+      "updatedAt": "2026-08-18T15:18:28.732Z",
+      "slaDeadline": "2026-08-20T15:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-18T15:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-18T15:18:28.732Z",
+          "note": "Detected keywords aligned to sanitation concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-18T15:19:28.732Z",
+          "note": "Assigned to Municipal Sanitation."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-18T18:18:28.732Z",
+          "note": "Authority has started review."
+        },
+        {
+          "status": "Action Taken",
+          "at": "2026-08-19T01:18:28.732Z",
+          "note": "On-ground action initiated."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-5",
+      "complaintId": "JS-2026-UCFEE3G",
+      "citizenId": "u-cit-5",
+      "title": "Healthcare issue reported",
+      "description": "Demo complaint 5 about healthcare issue in locality.",
+      "category": "Healthcare",
+      "department": "Public Health Department",
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.617900000000002,
+        "longitude": 77.21300000000001
+      },
+      "priority": "High",
+      "status": "resolved",
+      "evidence": [],
+      "assignedAuthority": "u-auth-2",
+      "createdAt": "2026-08-18T07:18:28.732Z",
+      "updatedAt": "2026-08-18T07:18:28.732Z",
+      "slaDeadline": "2026-08-20T07:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-18T07:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-18T07:18:28.732Z",
+          "note": "Detected keywords aligned to healthcare concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-18T07:19:28.732Z",
+          "note": "Assigned to Public Health Department."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-18T10:18:28.732Z",
+          "note": "Authority has started review."
+        },
+        {
+          "status": "Action Taken",
+          "at": "2026-08-18T17:18:28.732Z",
+          "note": "On-ground action initiated."
+        },
+        {
+          "status": "Resolved",
+          "at": "2026-08-19T03:18:28.732Z",
+          "note": "Marked resolved by authority."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-6",
+      "complaintId": "JS-2026-26CEY26",
+      "citizenId": "u-cit-1",
+      "title": "Education issue reported",
+      "description": "Demo complaint 6 about education issue in locality.",
+      "category": "Education",
+      "department": "Education Department",
+      "location": {
+        "state": "Delhi",
+        "district": "South Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6189,
+        "longitude": 77.214
+      },
+      "priority": "Medium",
+      "status": "pending",
+      "evidence": [],
+      "assignedAuthority": "u-auth-3",
+      "createdAt": "2026-08-17T23:18:28.732Z",
+      "updatedAt": "2026-08-17T23:18:28.732Z",
+      "slaDeadline": "2026-08-19T23:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-17T23:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-17T23:18:28.732Z",
+          "note": "Detected keywords aligned to education concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-17T23:19:28.732Z",
+          "note": "Assigned to Education Department."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-7",
+      "complaintId": "JS-2026-47BMLNJ",
+      "citizenId": "u-cit-2",
+      "title": "Transport issue reported",
+      "description": "Demo complaint 7 about transport issue in locality.",
+      "category": "Transport",
+      "department": "General Grievance Cell",
+      "location": {
+        "state": "Delhi",
+        "district": "East Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6199,
+        "longitude": 77.215
+      },
+      "priority": "Medium",
+      "status": "submitted",
+      "evidence": [],
+      "assignedAuthority": "u-auth-1",
+      "createdAt": "2026-08-17T15:18:28.732Z",
+      "updatedAt": "2026-08-17T15:18:28.732Z",
+      "slaDeadline": "2026-08-19T15:18:28.732Z",
+      "escalationLevel": 1,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-17T15:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-17T15:18:28.732Z",
+          "note": "No specific category keywords detected; routed to general grievance handling."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-17T15:19:28.732Z",
+          "note": "Assigned to General Grievance Cell."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-8",
+      "complaintId": "JS-2026-9RBN9FE",
+      "citizenId": "u-cit-3",
+      "title": "Government Services issue reported",
+      "description": "Demo complaint 8 about government services issue in locality.",
+      "category": "Government Services",
+      "department": "General Grievance Cell",
+      "location": {
+        "state": "UP",
+        "district": "Noida",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.620900000000002,
+        "longitude": 77.21600000000001
+      },
+      "priority": "Medium",
+      "status": "assigned",
+      "evidence": [],
+      "assignedAuthority": "u-auth-2",
+      "createdAt": "2026-08-17T07:18:28.732Z",
+      "updatedAt": "2026-08-17T07:18:28.732Z",
+      "slaDeadline": "2026-08-19T07:18:28.732Z",
+      "escalationLevel": 1,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-17T07:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-17T07:18:28.732Z",
+          "note": "No specific category keywords detected; routed to general grievance handling."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-17T07:19:28.732Z",
+          "note": "Assigned to General Grievance Cell."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-9",
+      "complaintId": "JS-2026-H9BYJX5",
+      "citizenId": "u-cit-4",
+      "title": "Public Safety issue reported",
+      "description": "Demo complaint 9 about public safety issue in locality.",
+      "category": "Public Safety",
+      "department": "General Grievance Cell",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6219,
+        "longitude": 77.217
+      },
+      "priority": "Medium",
+      "status": "in_review",
+      "evidence": [],
+      "assignedAuthority": "u-auth-3",
+      "createdAt": "2026-08-16T23:18:28.732Z",
+      "updatedAt": "2026-08-16T23:18:28.732Z",
+      "slaDeadline": "2026-08-18T23:18:28.732Z",
+      "escalationLevel": 1,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-16T23:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-16T23:18:28.732Z",
+          "note": "No specific category keywords detected; routed to general grievance handling."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-16T23:19:28.732Z",
+          "note": "Assigned to General Grievance Cell."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-17T02:18:28.732Z",
+          "note": "Authority has started review."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-10",
+      "complaintId": "JS-2026-DASNHAT",
+      "citizenId": "u-cit-5",
+      "title": "Crime/Incident issue reported",
+      "description": "Demo complaint 10 about crime/incident issue in locality.",
+      "category": "Crime/Incident",
+      "department": "Police Liaison Cell (Prototype Integration)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6229,
+        "longitude": 77.218
+      },
+      "priority": "High",
+      "status": "action_taken",
+      "evidence": [],
+      "assignedAuthority": "u-auth-1",
+      "createdAt": "2026-08-16T15:18:28.732Z",
+      "updatedAt": "2026-08-16T15:18:28.732Z",
+      "slaDeadline": "2026-08-18T15:18:28.732Z",
+      "escalationLevel": 2,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-16T15:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-16T15:18:28.732Z",
+          "note": "Detected keywords aligned to crime/incident concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-16T15:19:28.732Z",
+          "note": "Assigned to Police Liaison Cell (Prototype Integration)."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-16T18:18:28.732Z",
+          "note": "Authority has started review."
+        },
+        {
+          "status": "Action Taken",
+          "at": "2026-08-17T01:18:28.732Z",
+          "note": "On-ground action initiated."
+        }
+      ],
+      "sensitive": true
+    },
+    {
+      "id": "c-11",
+      "complaintId": "JS-2026-VG8A9UK",
+      "citizenId": "u-cit-1",
+      "title": "Roads & Infrastructure issue reported",
+      "description": "Demo complaint 11 about roads & infrastructure issue in locality.",
+      "category": "Roads & Infrastructure",
+      "department": "Municipal/Public Works Authority",
+      "location": {
+        "state": "Delhi",
+        "district": "South Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.623900000000003,
+        "longitude": 77.21900000000001
+      },
+      "priority": "High",
+      "status": "resolved",
+      "evidence": [],
+      "assignedAuthority": "u-auth-2",
+      "createdAt": "2026-08-16T07:18:28.732Z",
+      "updatedAt": "2026-08-16T07:18:28.732Z",
+      "slaDeadline": "2026-08-18T07:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-16T07:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-16T07:18:28.732Z",
+          "note": "Detected keywords aligned to roads & infrastructure concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-16T07:19:28.732Z",
+          "note": "Assigned to Municipal/Public Works Authority."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-16T10:18:28.732Z",
+          "note": "Authority has started review."
+        },
+        {
+          "status": "Action Taken",
+          "at": "2026-08-16T17:18:28.732Z",
+          "note": "On-ground action initiated."
+        },
+        {
+          "status": "Resolved",
+          "at": "2026-08-17T03:18:28.732Z",
+          "note": "Marked resolved by authority."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-12",
+      "complaintId": "JS-2026-FMKSVRQ",
+      "citizenId": "u-cit-2",
+      "title": "Water Supply issue reported",
+      "description": "Demo complaint 12 about water supply issue in locality.",
+      "category": "Water Supply",
+      "department": "Water Board",
+      "location": {
+        "state": "Delhi",
+        "district": "East Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6249,
+        "longitude": 77.22
+      },
+      "priority": "Medium",
+      "status": "pending",
+      "evidence": [],
+      "assignedAuthority": "u-auth-3",
+      "createdAt": "2026-08-15T23:18:28.732Z",
+      "updatedAt": "2026-08-15T23:18:28.732Z",
+      "slaDeadline": "2026-08-17T23:18:28.732Z",
+      "escalationLevel": 2,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-15T23:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-15T23:18:28.732Z",
+          "note": "Detected keywords aligned to water supply concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-15T23:19:28.732Z",
+          "note": "Assigned to Water Board."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-13",
+      "complaintId": "JS-2026-NP9R7D2",
+      "citizenId": "u-cit-3",
+      "title": "Electricity issue reported",
+      "description": "Demo complaint 13 about electricity issue in locality.",
+      "category": "Electricity",
+      "department": "Electricity Board",
+      "location": {
+        "state": "UP",
+        "district": "Noida",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6259,
+        "longitude": 77.221
+      },
+      "priority": "High",
+      "status": "submitted",
+      "evidence": [],
+      "assignedAuthority": "u-auth-1",
+      "createdAt": "2026-08-15T15:18:28.732Z",
+      "updatedAt": "2026-08-15T15:18:28.732Z",
+      "slaDeadline": "2026-08-17T15:18:28.732Z",
+      "escalationLevel": 3,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-15T15:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-15T15:18:28.732Z",
+          "note": "Detected keywords aligned to electricity concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-15T15:19:28.732Z",
+          "note": "Assigned to Electricity Board."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-14",
+      "complaintId": "JS-2026-5UCYKRH",
+      "citizenId": "u-cit-4",
+      "title": "Sanitation issue reported",
+      "description": "Demo complaint 14 about sanitation issue in locality.",
+      "category": "Sanitation",
+      "department": "Municipal Sanitation",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.626900000000003,
+        "longitude": 77.22200000000001
+      },
+      "priority": "Medium",
+      "status": "assigned",
+      "evidence": [],
+      "assignedAuthority": "u-auth-2",
+      "createdAt": "2026-08-15T07:18:28.732Z",
+      "updatedAt": "2026-08-15T07:18:28.732Z",
+      "slaDeadline": "2026-08-17T07:18:28.732Z",
+      "escalationLevel": 3,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-15T07:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-15T07:18:28.732Z",
+          "note": "Detected keywords aligned to sanitation concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-15T07:19:28.732Z",
+          "note": "Assigned to Municipal Sanitation."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-15",
+      "complaintId": "JS-2026-VDLB54T",
+      "citizenId": "u-cit-5",
+      "title": "Healthcare issue reported",
+      "description": "Demo complaint 15 about healthcare issue in locality.",
+      "category": "Healthcare",
+      "department": "Public Health Department",
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6279,
+        "longitude": 77.223
+      },
+      "priority": "High",
+      "status": "in_review",
+      "evidence": [],
+      "assignedAuthority": "u-auth-3",
+      "createdAt": "2026-08-14T23:18:28.732Z",
+      "updatedAt": "2026-08-14T23:18:28.732Z",
+      "slaDeadline": "2026-08-16T23:18:28.732Z",
+      "escalationLevel": 3,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-14T23:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-14T23:18:28.732Z",
+          "note": "Detected keywords aligned to healthcare concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-14T23:19:28.732Z",
+          "note": "Assigned to Public Health Department."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-15T02:18:28.732Z",
+          "note": "Authority has started review."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-16",
+      "complaintId": "JS-2026-ERDD7KB",
+      "citizenId": "u-cit-1",
+      "title": "Education issue reported",
+      "description": "Demo complaint 16 about education issue in locality.",
+      "category": "Education",
+      "department": "Education Department",
+      "location": {
+        "state": "Delhi",
+        "district": "South Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6289,
+        "longitude": 77.224
+      },
+      "priority": "Medium",
+      "status": "action_taken",
+      "evidence": [],
+      "assignedAuthority": "u-auth-1",
+      "createdAt": "2026-08-14T15:18:28.732Z",
+      "updatedAt": "2026-08-14T15:18:28.732Z",
+      "slaDeadline": "2026-08-16T15:18:28.732Z",
+      "escalationLevel": 3,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-14T15:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-14T15:18:28.732Z",
+          "note": "Detected keywords aligned to education concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-14T15:19:28.732Z",
+          "note": "Assigned to Education Department."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-14T18:18:28.732Z",
+          "note": "Authority has started review."
+        },
+        {
+          "status": "Action Taken",
+          "at": "2026-08-15T01:18:28.732Z",
+          "note": "On-ground action initiated."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-17",
+      "complaintId": "JS-2026-44BF3LU",
+      "citizenId": "u-cit-2",
+      "title": "Transport issue reported",
+      "description": "Demo complaint 17 about transport issue in locality.",
+      "category": "Transport",
+      "department": "General Grievance Cell",
+      "location": {
+        "state": "Delhi",
+        "district": "East Delhi",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6299,
+        "longitude": 77.22500000000001
+      },
+      "priority": "Medium",
+      "status": "resolved",
+      "evidence": [],
+      "assignedAuthority": "u-auth-2",
+      "createdAt": "2026-08-14T07:18:28.732Z",
+      "updatedAt": "2026-08-14T07:18:28.732Z",
+      "slaDeadline": "2026-08-16T07:18:28.732Z",
+      "escalationLevel": 0,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-14T07:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-14T07:18:28.732Z",
+          "note": "No specific category keywords detected; routed to general grievance handling."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-14T07:19:28.732Z",
+          "note": "Assigned to General Grievance Cell."
+        },
+        {
+          "status": "Authority Reviewing",
+          "at": "2026-08-14T10:18:28.732Z",
+          "note": "Authority has started review."
+        },
+        {
+          "status": "Action Taken",
+          "at": "2026-08-14T17:18:28.732Z",
+          "note": "On-ground action initiated."
+        },
+        {
+          "status": "Resolved",
+          "at": "2026-08-15T03:18:28.732Z",
+          "note": "Marked resolved by authority."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-18",
+      "complaintId": "JS-2026-53FLK4N",
+      "citizenId": "u-cit-3",
+      "title": "Government Services issue reported",
+      "description": "Demo complaint 18 about government services issue in locality.",
+      "category": "Government Services",
+      "department": "General Grievance Cell",
+      "location": {
+        "state": "UP",
+        "district": "Noida",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6309,
+        "longitude": 77.226
+      },
+      "priority": "Medium",
+      "status": "pending",
+      "evidence": [],
+      "assignedAuthority": "u-auth-3",
+      "createdAt": "2026-08-13T23:18:28.732Z",
+      "updatedAt": "2026-08-13T23:18:28.732Z",
+      "slaDeadline": "2026-08-15T23:18:28.732Z",
+      "escalationLevel": 3,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-13T23:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-13T23:18:28.732Z",
+          "note": "No specific category keywords detected; routed to general grievance handling."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-13T23:19:28.732Z",
+          "note": "Assigned to General Grievance Cell."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-19",
+      "complaintId": "JS-2026-G9959ZT",
+      "citizenId": "u-cit-4",
+      "title": "Public Safety issue reported",
+      "description": "Demo complaint 19 about public safety issue in locality.",
+      "category": "Public Safety",
+      "department": "General Grievance Cell",
+      "location": {
+        "state": "Maharashtra",
+        "district": "Pune",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6319,
+        "longitude": 77.227
+      },
+      "priority": "Medium",
+      "status": "submitted",
+      "evidence": [],
+      "assignedAuthority": "u-auth-1",
+      "createdAt": "2026-08-13T15:18:28.732Z",
+      "updatedAt": "2026-08-13T15:18:28.732Z",
+      "slaDeadline": "2026-08-15T15:18:28.732Z",
+      "escalationLevel": 3,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-13T15:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-13T15:18:28.732Z",
+          "note": "No specific category keywords detected; routed to general grievance handling."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-13T15:19:28.732Z",
+          "note": "Assigned to General Grievance Cell."
+        }
+      ],
+      "sensitive": false
+    },
+    {
+      "id": "c-20",
+      "complaintId": "JS-2026-EPVA5EH",
+      "citizenId": "u-cit-5",
+      "title": "Crime/Incident issue reported",
+      "description": "Demo complaint 20 about crime/incident issue in locality.",
+      "category": "Crime/Incident",
+      "department": "Police Liaison Cell (Prototype Integration)",
+      "location": {
+        "state": "Karnataka",
+        "district": "Bengaluru",
+        "cityVillage": "Demo Ward",
+        "latitude": 28.6329,
+        "longitude": 77.22800000000001
+      },
+      "priority": "High",
+      "status": "assigned",
+      "evidence": [],
+      "assignedAuthority": "u-auth-2",
+      "createdAt": "2026-08-13T07:18:28.732Z",
+      "updatedAt": "2026-08-13T07:18:28.732Z",
+      "slaDeadline": "2026-08-15T07:18:28.732Z",
+      "escalationLevel": 3,
+      "timeline": [
+        {
+          "status": "Complaint Submitted",
+          "at": "2026-08-13T07:18:28.732Z",
+          "note": "Complaint registered by citizen."
+        },
+        {
+          "status": "AI Classification Completed",
+          "at": "2026-08-13T07:18:28.732Z",
+          "note": "Detected keywords aligned to crime/incident concerns."
+        },
+        {
+          "status": "Assigned to Department",
+          "at": "2026-08-13T07:19:28.732Z",
+          "note": "Assigned to Police Liaison Cell (Prototype Integration)."
+        }
+      ],
+      "sensitive": true
+    }
+  ],
+  "departments": [
+    {
+      "id": "d-1",
+      "name": "Municipal/Public Works Authority",
+      "state": "Delhi",
+      "jurisdiction": "Urban",
+      "contact": "011-40000001",
+      "active": true
+    },
+    {
+      "id": "d-2",
+      "name": "Electricity Board",
+      "state": "Delhi",
+      "jurisdiction": "State",
+      "contact": "011-40000002",
+      "active": true
+    },
+    {
+      "id": "d-3",
+      "name": "Water Board",
+      "state": "Delhi",
+      "jurisdiction": "State",
+      "contact": "011-40000003",
+      "active": true
+    },
+    {
+      "id": "d-4",
+      "name": "Public Health Department",
+      "state": "Delhi",
+      "jurisdiction": "State",
+      "contact": "011-40000004",
+      "active": true
+    },
+    {
+      "id": "d-5",
+      "name": "Education Department",
+      "state": "Delhi",
+      "jurisdiction": "State",
+      "contact": "011-40000005",
+      "active": true
+    },
+    {
+      "id": "d-6",
+      "name": "Public Safety Cell",
+      "state": "Delhi",
+      "jurisdiction": "State",
+      "contact": "011-40000006",
+      "active": true
+    }
+  ],
+  "notifications": [
+    {
+      "id": "n-0-1",
+      "userId": "u-cit-1",
+      "title": "Complaint JS-2026-CQAKBCW assigned",
+      "message": "Complaint JS-2026-CQAKBCW has been assigned to Municipal/Public Works Authority.",
+      "read": true,
+      "createdAt": "2026-08-19T15:18:28.732Z"
+    },
+    {
+      "id": "n-0-2",
+      "userId": "u-auth-1",
+      "title": "New assigned complaint",
+      "message": "JS-2026-CQAKBCW assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-19T15:18:28.732Z"
+    },
+    {
+      "id": "n-1-1",
+      "userId": "u-cit-2",
+      "title": "Complaint JS-2026-RBHPAVZ assigned",
+      "message": "Complaint JS-2026-RBHPAVZ has been assigned to Water Board.",
+      "read": false,
+      "createdAt": "2026-08-19T07:18:28.732Z"
+    },
+    {
+      "id": "n-1-2",
+      "userId": "u-auth-2",
+      "title": "New assigned complaint",
+      "message": "JS-2026-RBHPAVZ assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-19T07:18:28.732Z"
+    },
+    {
+      "id": "n-2-1",
+      "userId": "u-cit-3",
+      "title": "Complaint JS-2026-AHD4BSB assigned",
+      "message": "Complaint JS-2026-AHD4BSB has been assigned to Electricity Board.",
+      "read": true,
+      "createdAt": "2026-08-18T23:18:28.732Z"
+    },
+    {
+      "id": "n-2-2",
+      "userId": "u-auth-3",
+      "title": "New assigned complaint",
+      "message": "JS-2026-AHD4BSB assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-18T23:18:28.732Z"
+    },
+    {
+      "id": "n-3-1",
+      "userId": "u-cit-4",
+      "title": "Complaint JS-2026-LTSLXV9 assigned",
+      "message": "Complaint JS-2026-LTSLXV9 has been assigned to Municipal Sanitation.",
+      "read": false,
+      "createdAt": "2026-08-18T15:18:28.732Z"
+    },
+    {
+      "id": "n-3-2",
+      "userId": "u-auth-1",
+      "title": "New assigned complaint",
+      "message": "JS-2026-LTSLXV9 assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-18T15:18:28.732Z"
+    },
+    {
+      "id": "n-4-1",
+      "userId": "u-cit-5",
+      "title": "Complaint JS-2026-UCFEE3G assigned",
+      "message": "Complaint JS-2026-UCFEE3G has been assigned to Public Health Department.",
+      "read": true,
+      "createdAt": "2026-08-18T07:18:28.732Z"
+    },
+    {
+      "id": "n-4-2",
+      "userId": "u-auth-2",
+      "title": "New assigned complaint",
+      "message": "JS-2026-UCFEE3G assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-18T07:18:28.732Z"
+    },
+    {
+      "id": "n-5-1",
+      "userId": "u-cit-1",
+      "title": "Complaint JS-2026-26CEY26 assigned",
+      "message": "Complaint JS-2026-26CEY26 has been assigned to Education Department.",
+      "read": false,
+      "createdAt": "2026-08-17T23:18:28.732Z"
+    },
+    {
+      "id": "n-5-2",
+      "userId": "u-auth-3",
+      "title": "New assigned complaint",
+      "message": "JS-2026-26CEY26 assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-17T23:18:28.732Z"
+    },
+    {
+      "id": "n-6-1",
+      "userId": "u-cit-2",
+      "title": "Complaint JS-2026-47BMLNJ assigned",
+      "message": "Complaint JS-2026-47BMLNJ has been assigned to General Grievance Cell.",
+      "read": true,
+      "createdAt": "2026-08-17T15:18:28.732Z"
+    },
+    {
+      "id": "n-6-2",
+      "userId": "u-auth-1",
+      "title": "New assigned complaint",
+      "message": "JS-2026-47BMLNJ assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-17T15:18:28.732Z"
+    },
+    {
+      "id": "n-7-1",
+      "userId": "u-cit-3",
+      "title": "Complaint JS-2026-9RBN9FE assigned",
+      "message": "Complaint JS-2026-9RBN9FE has been assigned to General Grievance Cell.",
+      "read": false,
+      "createdAt": "2026-08-17T07:18:28.732Z"
+    },
+    {
+      "id": "n-7-2",
+      "userId": "u-auth-2",
+      "title": "New assigned complaint",
+      "message": "JS-2026-9RBN9FE assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-17T07:18:28.732Z"
+    },
+    {
+      "id": "n-8-1",
+      "userId": "u-cit-4",
+      "title": "Complaint JS-2026-H9BYJX5 assigned",
+      "message": "Complaint JS-2026-H9BYJX5 has been assigned to General Grievance Cell.",
+      "read": true,
+      "createdAt": "2026-08-16T23:18:28.732Z"
+    },
+    {
+      "id": "n-8-2",
+      "userId": "u-auth-3",
+      "title": "New assigned complaint",
+      "message": "JS-2026-H9BYJX5 assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-16T23:18:28.732Z"
+    },
+    {
+      "id": "n-9-1",
+      "userId": "u-cit-5",
+      "title": "Complaint JS-2026-DASNHAT assigned",
+      "message": "Complaint JS-2026-DASNHAT has been assigned to Police Liaison Cell (Prototype Integration).",
+      "read": false,
+      "createdAt": "2026-08-16T15:18:28.732Z"
+    },
+    {
+      "id": "n-9-2",
+      "userId": "u-auth-1",
+      "title": "New assigned complaint",
+      "message": "JS-2026-DASNHAT assigned to you for action.",
+      "read": false,
+      "createdAt": "2026-08-16T15:18:28.732Z"
+    }
+  ],
+  "feedback": [
+    {
+      "id": "f-1",
+      "complaintId": "c-5",
+      "citizenId": "u-cit-5",
+      "rating": 3,
+      "resolutionStatus": "Yes",
+      "comment": "Demo feedback submitted after resolution.",
+      "createdAt": "2026-08-19T15:18:28.732Z"
+    },
+    {
+      "id": "f-2",
+      "complaintId": "c-11",
+      "citizenId": "u-cit-1",
+      "rating": 4,
+      "resolutionStatus": "Partially",
+      "comment": "Demo feedback submitted after resolution.",
+      "createdAt": "2026-08-19T15:18:28.732Z"
+    },
+    {
+      "id": "f-3",
+      "complaintId": "c-17",
+      "citizenId": "u-cit-2",
+      "rating": 5,
+      "resolutionStatus": "Yes",
+      "comment": "Demo feedback submitted after resolution.",
+      "createdAt": "2026-08-19T15:18:28.732Z"
+    }
+  ],
+  "settings": {
+    "sla": {
+      "firstEscalationHours": 48,
+      "higherAuthorityHours": 72,
+      "departmentEscalationHours": 96
+    }
+  }
+}
